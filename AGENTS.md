@@ -1,6 +1,6 @@
 # AGENTS.md: instructions for coding agents in this repo
 
-This is **awesome-opus-trading**, a free, runnable desk for turning **Claude Opus 5.6** into a 24/7 research-and-paper-trading team, made by **@MAXdeg0** (https://x.com/MAXdeg0). It follows Roan's article *How to Turn Claude Opus 5.6 Into a 24/7 Autonomous Trader*.
+This is **opus-quant**, a free, runnable desk for turning **Claude Opus 5.6** into a 24/7 research-and-paper-trading team, made by **@MAXdeg0** (https://x.com/MAXdeg0). It follows Roan's article *How to Turn Claude Opus 5.6 Into a 24/7 Autonomous Trader*.
 
 The desk rules are in [CLAUDE.md](CLAUDE.md). They apply to every agent, whatever tool you are.
 
