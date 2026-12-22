@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+secrets/
+target/
+reports/paper_state.json
+.DS_Store
+reports/paper_trades.csv
+reports/bandit.json
+Cargo.lock
