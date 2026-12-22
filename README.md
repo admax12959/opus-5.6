@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/maxdeg0/opus-quant">
+<a href="https://github.com/maxdeg0/opus-5.6">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
     <img alt="Opus Quant: turn Claude Opus 5.6 into a 24/7 autonomous trader that learns. By @MAXdeg0" src="assets/banner-light.png" width="100%">
@@ -9,8 +9,8 @@
 
 <br/>
 
-[![Claude Code](https://img.shields.io/badge/Claude_Code-Opus_5.6-D97757?style=flat-square)](https://github.com/maxdeg0/opus-quant)
-[![Stars](https://img.shields.io/github/stars/maxdeg0/opus-quant?style=flat-square&logo=github&color=D97757)](https://github.com/maxdeg0/opus-quant/stargazers)
+[![Claude Code](https://img.shields.io/badge/Claude_Code-Opus_5.6-D97757?style=flat-square)](https://github.com/maxdeg0/opus-5.6)
+[![Stars](https://img.shields.io/github/stars/maxdeg0/opus-5.6?style=flat-square&logo=github&color=D97757)](https://github.com/maxdeg0/opus-5.6/stargazers)
 [![Agents](https://img.shields.io/badge/desk_agents-4_%2B_risk_desk-D97757?style=flat-square)](.claude/agents)
 [![Tests](https://img.shields.io/badge/tests-python_%2B_rust-D97757?style=flat-square&logo=python&logoColor=white)](tests)
 [![Mode](https://img.shields.io/badge/mode-paper_trading_only-0F172A?style=flat-square)](DISCLAIMER.md)
@@ -128,7 +128,7 @@ flowchart LR
 ## 🚀 Quick start
 
 ```bash
-git clone https://github.com/maxdeg0/opus-quant.git trading-desk
+git clone https://github.com/maxdeg0/opus-5.6.git trading-desk
 cd trading-desk
 ./scripts/setup.sh            # venv + pandas/numpy/scipy + simulated demo data
 
@@ -206,7 +206,7 @@ Every promoted challenger starts again at rung 1. Every rung is signed by YOU. T
 ## 📂 Layout
 
 ```
-opus-quant/
+opus-5.6/
 ├── CLAUDE.md                  desk rules (read first by Claude Code)
 ├── AGENTS.md                  same rules for other coding agents
 ├── .claude/
