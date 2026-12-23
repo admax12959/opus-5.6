@@ -1,3 +1,6 @@
+> **Source code removed (2026-12-23).** No strategy tested here passed its checks. The docs and the
+> [trial log](reports/trials.csv) are kept as a record. Commands and links to code below no longer work.
+
 <div align="center">
 
 <a href="https://github.com/maxdeg0/opus-5.6">

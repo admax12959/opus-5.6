@@ -9,3 +9,10 @@ reports/paper_state.json
 reports/paper_trades.csv
 reports/bandit.json
 Cargo.lock
+logs/*
+!logs/.gitkeep
+data/*_perp_*.csv
+reports/*.tmp
+reports/replay_trades.csv
+reports/demo_trials.csv
+reports/demo_weekly.md
